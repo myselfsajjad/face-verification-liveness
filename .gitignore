@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project safety rules (no face images or large weights on GitHub)
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.onnx
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.key
+*.enc
+attendance*.csv
+gallery*

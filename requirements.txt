@@ -1,0 +1,13 @@
+numpy
+opencv-python
+onnxruntime
+insightface
+timm
+torch
+torchvision
+scikit-learn
+scikit-image
+joblib
+cryptography
+matplotlib
+pandas
