@@ -1,0 +1,19 @@
+{
+  "liveness_cnn_model": "mobilenetv3_large_100",
+  "liveness_threshold": 0.6970000000000001,
+  "face_cosine_threshold": 0.144,
+  "crop_scale_cnn": 1.4,
+  "crop_scale_svm": 1.2,
+  "fft_radius_ratio": 0.25,
+  "fusion": {
+    "intercept": -6.014128414982998,
+    "coef_cnn": 7.6916730866692955,
+    "coef_svm": 4.007803612170147,
+    "coef_fft": -0.0087858440593478
+  },
+  "kiosk_resolution": [
+    640,
+    480
+  ],
+  "target_min_cpu_fps": 10.0
+}

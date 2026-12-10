@@ -1,0 +1,6 @@
+Slice,Pairs,Accuracy (%),Gap (pp)
+Overall LFW,6000,99.85,0.0
+Eyeglasses,1510,99.93,-0.08
+Sunglasses,205,100.0,-0.15
+Hat,1505,99.87,-0.02
+Harsh Lighting,4307,99.86,-0.01

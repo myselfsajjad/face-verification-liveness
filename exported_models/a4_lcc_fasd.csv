@@ -1,0 +1,5 @@
+lcc_split,n,APCER (%),BPCER (%),ACER (%)
+all,18827,23.52,19.1,21.31
+LCC_FASD_development,2948,36.69,19.51,28.1
+LCC_FASD_evaluation,7580,20.44,26.43,23.44
+LCC_FASD_training,8299,21.96,17.09,19.53

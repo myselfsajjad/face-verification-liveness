@@ -1,0 +1,9 @@
+Dataset,Detector,Images,Det Rate (%),CPU FPS,ms/img
+LFW (1000),Haar Cascade (CV2),1000,99.0,47.2,21.19
+LFW (1000),HOG (dlib),1000,99.4,102.9,9.72
+LFW (1000),YuNet (OpenCV),1000,100.0,254.6,3.93
+LFW (1000),InsightFace SCRFD,1000,100.0,19.6,50.9
+CelebA-Spoof (1000),Haar Cascade (CV2),1000,84.8,10.7,93.69
+CelebA-Spoof (1000),HOG (dlib),1000,82.8,18.5,54.07
+CelebA-Spoof (1000),YuNet (OpenCV),1000,98.4,39.7,25.2
+CelebA-Spoof (1000),InsightFace SCRFD,1000,98.4,25.2,39.72
